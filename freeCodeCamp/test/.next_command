@@ -52,3 +52,6 @@ pwd
 ls --color=auto
 cdc ..
 cd ..
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+ls --color=auto
