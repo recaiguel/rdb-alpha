@@ -55,3 +55,6 @@ cd ..
 __vsc_prompt_cmd_original
 __vsc_prompt_cmd_original
 ls --color=auto
+more test/
+more package
+more package.json
