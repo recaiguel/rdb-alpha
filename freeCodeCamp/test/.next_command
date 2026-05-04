@@ -147,3 +147,4 @@ touch lato.font
 touch menlo.font
 l
 ls --color=auto
+touch CodeAlly.svg
