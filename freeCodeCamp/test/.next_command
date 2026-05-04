@@ -65,3 +65,37 @@ ls --color=auto
 ls --color=auto -l
 cd has
 ls --color=auto
+cd test
+ls --color=auto
+more index.js
+cd
+ls --color=auto
+ls --color=auto -l
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+cd
+cd ..
+ls --color=auto
+clear
+cd ..
+ls --color=auto
+more workspace
+cd workspaces
+ls --color=auto
+cd
+cd
+cd ..
+ls --color=auto
+cd ..
+cd workspace
+ls --color=auto
+cd project/
+ls --color=auto
+cd freeCodeCamp/
+pwd
+ls --color=auto
+cd node_modules/
+ls --color=auto
+cd has
+ls --color=auto
+more README.md
