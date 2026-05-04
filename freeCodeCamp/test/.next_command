@@ -381,3 +381,16 @@ ls --color=auto
 find -name
 find -name images/
 find -name images
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+mv /images client/assets/images/
+mv /images client/assets/images
+mv /images client/assets/
+ls --color=auto
+mv images/ client/assets/
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+mv images/ client/assets/
+ls --color=auto
+mv header.png client/assets/images/
