@@ -42,3 +42,5 @@ __vsc_prompt_cmd_original
 __vsc_prompt_cmd_original
 echo hello terminal
 pwd
+__vsc_prompt_cmd_original
+ls --color=auto
