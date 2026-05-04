@@ -359,3 +359,5 @@ __vsc_prompt_cmd_original
 mv header.png /website
 mv header.png ..
 ls --color=auto
+ls --color=auto
+cd ..
