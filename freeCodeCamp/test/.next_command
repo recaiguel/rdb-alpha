@@ -325,3 +325,29 @@ cd assets/
 mkdir images
 cd images
 touch background.jpg
+cd ..
+cd ../..
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+ls --color=auto
+cd images/
+ls --color=auto
+cd ..
+ls --color=auto
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+mv CodeAlly.svg client/assets/images/
+mv CodeRoad.svg client/assets/images/
+cd client/assets/images/
+ld
+ls --color=auto
+mv CodeRoad.svg /website
+sudo mv CodeRoad.svg /website
+sudo mv CodeAlly.svg /website
+ls#
+ls --color=auto
+rm background.jpg
+cd ../../..
