@@ -312,3 +312,4 @@ __vsc_prompt_cmd_original
 ls --color=auto
 cd website/
 find -name index.html
+find -name styles.css
