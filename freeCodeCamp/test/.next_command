@@ -394,3 +394,6 @@ __vsc_prompt_cmd_original
 mv images/ client/assets/
 ls --color=auto
 mv header.png client/assets/images/
+find -name header
+find
+find -name header.png
