@@ -322,3 +322,4 @@ __vsc_prompt_cmd_original
 cd client/
 mkdir assets
 cd assets/
+mkdir images
