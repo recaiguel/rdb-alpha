@@ -363,3 +363,21 @@ ls --color=auto
 cd ..
 __vsc_prompt_cmd_original
 ls --color=auto
+ls --color=auto
+mv header.png client/assets/images/
+find
+cd client/assets/images/
+ls --color=auto
+mv header.png ../../..
+cd ../../..
+ls --color=auto
+find+
+find
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+find images/
+ls --color=auto
+find -name
+find -name images/
+find -name images
