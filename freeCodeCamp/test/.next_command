@@ -99,3 +99,4 @@ ls --color=auto
 cd has
 ls --color=auto
 more README.md
+ls --color=auto
