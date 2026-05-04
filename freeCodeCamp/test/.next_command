@@ -240,3 +240,5 @@ mv roboto.woff fonts/
 find
 mv lato.ttf fonts/
 mv menlo.otf fonts/
+ls --color=auto
+find
