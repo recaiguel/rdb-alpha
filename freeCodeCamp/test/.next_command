@@ -351,3 +351,5 @@ ls#
 ls --color=auto
 rm background.jpg
 cd ../../..
+ls --color=auto
+cd images
