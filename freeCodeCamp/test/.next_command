@@ -535,3 +535,6 @@ touch images/background.jpg
 rmdir images/
 rm images/background.jpg
 rmdir images/
+find
+l
+ls --color=auto
