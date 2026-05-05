@@ -582,3 +582,4 @@ __vsc_prompt_cmd_original
 touch server.js
 touch README.md
 ls --color=auto
+echo Yay!
