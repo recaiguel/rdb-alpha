@@ -528,3 +528,9 @@ touch images/footer.jpeg
 mv images/footer.jpeg client/assets/images/
 find
 rmdir images/
+ls --color=auto
+mkdir images
+ls --color=auto
+touch images/background.jpg
+rmdir images/
+rm images/background.jpg
