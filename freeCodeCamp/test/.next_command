@@ -597,3 +597,4 @@ more README.md
 ls --color=auto
 cd ..
 ls --color=auto
+mv website/ website-boilerplate
