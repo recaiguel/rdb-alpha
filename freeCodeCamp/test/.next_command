@@ -526,3 +526,4 @@ cd ..
 mkdir images
 touch images/footer.jpeg
 mv images/footer.jpeg client/assets/images/
+find
