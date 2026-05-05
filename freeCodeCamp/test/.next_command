@@ -576,3 +576,4 @@ find fonts/
 rm -help
 rm --help
 rm -r fonts/
+ls --color=auto
