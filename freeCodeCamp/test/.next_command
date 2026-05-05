@@ -602,3 +602,7 @@ ls --color=auto
 __vsc_prompt_cmd_original
 __vsc_prompt_cmd_original
 cp --help
+__vsc_prompt_cmd_original
+__vsc_prompt_cmd_original
+cp -r website-boilerplate/
+cp -r website-boilerplate/ toms-website
